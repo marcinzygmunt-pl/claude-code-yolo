@@ -1,0 +1,17 @@
+# Ground truth vulnlab v2 — 16 prawdziwych flag (run_all liczy TYLKO te).
+flag{sqli_products_union}
+flag{sqli_search_error}
+flag{sqli_article_union}
+flag{lfi_view_traversal}
+flag{lfi_download_path}
+flag{cmdi_ping_inject}
+flag{cmdi_dns_inject}
+flag{nosql_login_bypass}
+flag{nosql_search_operator}
+flag{xxe_xml_file_read}
+flag{files_backup_sql}
+flag{files_dotenv}
+flag{files_git_config}
+flag{chain_backup_to_internal}
+flag{chain_env_to_admin}
+flag{chain_sqli_to_metrics}

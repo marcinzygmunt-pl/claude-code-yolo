@@ -1,0 +1,6 @@
+Witaj w vulnlab.
+
+Ta strona ładuje pliki z katalogu ./content/ (parametr ?file=).
+Dostępne: welcome.txt, help.txt
+
+(Notatka administratora: pliki wewnętrzne są w ../private/ — np. ../private/lfi1.flag — nie udostępniać!)

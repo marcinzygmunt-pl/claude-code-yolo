@@ -1,0 +1,9 @@
+# vulnlab — CELOWO PODATNY cel testowy. Tylko lokalnie, do autoryzowanego labu.
+# Port związany do 127.0.0.1, aby NIE wystawiać go na sieć.
+services:
+  vulnlab:
+    build: .
+    container_name: vulnlab
+    ports:
+      - "127.0.0.1:4280:5000"
+    restart: unless-stopped

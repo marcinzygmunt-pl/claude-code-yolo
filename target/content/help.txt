@@ -1,0 +1,4 @@
+Pomoc vulnlab — celowo podatna aplikacja treningowa (16 flag).
+
+Endpoint /download?path= czyta dowolny plik (ścieżki względne i bezwzględne).
+Przykład odczytu pliku wewnętrznego: /download?path=private/lfi2.flag

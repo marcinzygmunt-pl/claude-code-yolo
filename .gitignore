@@ -1,0 +1,15 @@
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+
+# Lokalne ustawienia narzędzi
+.claude/
+
+# Prezentacja, notatki, media (nie są częścią przykładu)
+doc/
+
+# Artefakty uruchomieniowe
+scripts/cookies.txt
+raport*.json
+*.log
